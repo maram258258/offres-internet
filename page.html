@@ -64,9 +64,6 @@
       <section id="comparaison">
         <h2>Tableau Comparatif</h2>
         <table border="1">
-          <caption>
-            comparition
-          </caption>
           <tr>
             <th>Critères</th>
             <th>ADSL</th>
@@ -99,10 +96,25 @@
           </tr>
         </table>
       </section>
+      <section id="contact">
+        <h2>CONTACT</h2>
+        <form id="form-contact" novalidate>
+          <label for="email">Votre email</label>
+          <input type="email" id="email" name="email" />
+          <label for="message">Votre message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            maxlength="200"
+          ></textarea>
+          <small id="compteur">0 / 200 caractères</small>
+          <button type="submit" class="bouton">Envoyer</button>
+        </form>
+      </section>
     </main>
     <!-- FOOTER -->
-    <h2>CONTACT</h2>
-    <footer id="contact">
+    <footer>
       <h3>Internet Plus</h3>
       <p>Votre connexion, notre priorité.</p>
       <p>&copy; 2026 Internet Plus - Tous droits réservés.</p>
